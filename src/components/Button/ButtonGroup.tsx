@@ -12,6 +12,7 @@ export type ButtonGroupProps = {
     gap?: Size;
     fluid?: boolean;
     joined?: boolean;
+    wrap?: boolean;
     color?: ButtonProps['color'];
     size?: ButtonProps['size'];
     shape?: ButtonProps['shape'];
@@ -28,23 +29,23 @@ export default function ButtonGroup<T extends ElementType = 'div'>({
     buttons = [],
     orientation = 'horizontal',
     align,
+    gap,
     fluid,
     joined,
-    gap,
+    wrap,
     color,
     size = 'm',
     shape,
     variant= 'plain',
-    wrap,
     ...props
 }: ComponentProps<ButtonGroupProps, T>) {
     const Root = as || 'div';
     const classNames = cn(className, {
         [orientation]: orientation,
         [`align-${align}`]: align,
+        gap,
         fluid,
         joined,
-        gap,
         wrap
     }, styles);
 
