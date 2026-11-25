@@ -36,10 +36,10 @@ export default function Flex<T extends ElementType = 'div'>({
         column,
         [`align-${align}`]: align,
         [`justify-${justify}`]: justify,
+        gap,
         fluid,
         inline,
-        wrap,
-        gap
+        wrap
     }, styles);
 
     return (
