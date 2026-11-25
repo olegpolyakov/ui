@@ -35,6 +35,10 @@
         align-items: center;
     }
 
+    .content {
+        white-space: nowrap;
+    }
+
     .startIcon,
     .endIcon {
         position: relative;
