@@ -108,6 +108,10 @@
         }
     }
 
+    .wrap {
+        flex-wrap: wrap;
+    }
+
     @include component.gaps((
         s: base.var(space-xxs),
         m: base.var(space-xs),

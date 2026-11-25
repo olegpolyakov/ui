@@ -35,6 +35,7 @@ export default function ButtonGroup<T extends ElementType = 'div'>({
     size = 'm',
     shape,
     variant= 'plain',
+    wrap,
     ...props
 }: ComponentProps<ButtonGroupProps, T>) {
     const Root = as || 'div';
@@ -43,7 +44,8 @@ export default function ButtonGroup<T extends ElementType = 'div'>({
         [`align-${align}`]: align,
         fluid,
         joined,
-        gap
+        gap,
+        wrap
     }, styles);
 
     return (
